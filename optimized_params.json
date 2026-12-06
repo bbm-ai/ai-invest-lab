@@ -1,25 +1,25 @@
 {
   "meta": {
-    "last_updated": "2026-11-29T09:45:22.125838",
+    "last_updated": "2026-12-06T09:47:24.129239",
     "environment": "production",
     "last_backtest_weeks": 10
   },
   "ma20": {
-    "days_threshold": 1,
+    "days_threshold": 2,
     "vix_limit": 40,
     "position_weight": 0.4,
     "trend_weight": 0.2,
     "vix_weight": 0.4,
     "backtest_result": {
-      "total_return": -5.64,
-      "qqq_return": -12.27,
-      "alpha": 6.63,
-      "sharpe_ratio": -2.91,
-      "max_drawdown": 9.04,
+      "total_return": -7.13,
+      "qqq_return": -12.46,
+      "alpha": 5.33,
+      "sharpe_ratio": -3.6,
+      "max_drawdown": 8.1,
       "win_rate": 42.5,
-      "profit_loss_ratio": 0.83,
-      "accuracy": 53.8,
-      "total_trades": 39
+      "profit_loss_ratio": 0.72,
+      "accuracy": 50.0,
+      "total_trades": 38
     }
   },
   "default": {
@@ -31,13 +31,13 @@
       "mag7": 0.15
     },
     "backtest_result": {
-      "total_return": -9.25,
-      "qqq_return": -12.27,
-      "alpha": 3.02,
-      "sharpe_ratio": -3.02,
-      "max_drawdown": 13.14,
+      "total_return": -8.95,
+      "qqq_return": -12.46,
+      "alpha": 3.52,
+      "sharpe_ratio": -2.85,
+      "max_drawdown": 12.44,
       "win_rate": 42.5,
-      "profit_loss_ratio": 0.79,
+      "profit_loss_ratio": 0.82,
       "accuracy": 62.5,
       "total_trades": 8
     }
